@@ -1,0 +1,4 @@
+interface:
+  display_name: "OODA Decision Loop"
+  short_description: "Observe, orient, decide, act under uncertainty"
+  default_prompt: "Use $ooda-decision-loop to make and update decisions quickly under uncertainty with observe, orient, decide, and act."

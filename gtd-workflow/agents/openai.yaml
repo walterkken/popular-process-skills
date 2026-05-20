@@ -1,0 +1,4 @@
+interface:
+  display_name: "GTD Workflow"
+  short_description: "Capture, clarify, organize, reflect, engage"
+  default_prompt: "Use $gtd-workflow to capture, clarify, organize, reflect, and engage a pile of tasks or commitments."

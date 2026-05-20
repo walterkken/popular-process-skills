@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lean Startup Validation"
+  short_description: "Build, measure, learn validation loop"
+  default_prompt: "Use $lean-startup-validation to test a startup or product idea with assumptions, MVP, metrics, learning, and pivot decisions."

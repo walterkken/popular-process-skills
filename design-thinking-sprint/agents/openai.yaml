@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Thinking Sprint"
+  short_description: "Empathize, define, ideate, prototype, test"
+  default_prompt: "Use $design-thinking-sprint to solve a user-centered design problem through empathize, define, ideate, prototype, and test."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDSA Improvement Loop"
+  short_description: "Plan, do, study, act continuous improvement"
+  default_prompt: "Use $pdsa-improvement-loop to run a small continuous improvement experiment with plan, do, study, and act."

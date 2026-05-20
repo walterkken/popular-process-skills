@@ -1,0 +1,4 @@
+interface:
+  display_name: "OKR Execution"
+  short_description: "Objectives, key results, and initiatives"
+  default_prompt: "Use $okr-execution to turn goals into objectives, measurable key results, initiatives, and review cadence."

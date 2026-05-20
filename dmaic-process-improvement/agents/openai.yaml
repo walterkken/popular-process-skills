@@ -1,0 +1,4 @@
+interface:
+  display_name: "DMAIC Process Improvement"
+  short_description: "Define, measure, analyze, improve, control"
+  default_prompt: "Use $dmaic-process-improvement to improve an existing process with define, measure, analyze, improve, and control."
