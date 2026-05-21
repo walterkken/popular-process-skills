@@ -15,7 +15,7 @@ Do not fabricate experiments, citations, data, tables, images, or equations. If 
 
 1. **Read writing-method sources**: use `references/writing-method-sources.md` to orient the paper-writing process.
 2. **Define paper target**: topic, field, audience, venue, contribution type, length, citation style, and ethical constraints.
-3. **Full-text access check**: ask whether the user has lawful institutional access, uploaded PDFs, author manuscripts, preprints, or open-access copies. Do not use Sci-Hub or pirate mirrors even if requested.
+3. **Full-text access check**: ask whether the user has lawful institutional access, uploaded PDFs, author manuscripts, preprints, or open-access copies. Use `references/user-provided-fulltext.md` for manual PDF intake. Do not use Sci-Hub or pirate mirrors even if requested.
 4. **Legal literature search**: use `references/legal-literature-search.md` to search OpenAlex, Crossref, Semantic Scholar, arXiv, PubMed, DOAJ, Unpaywall, official publisher pages, and user-provided PDFs.
 5. **Build evidence matrix**: record claim, source, method, data, result, limitation, and relevance.
 6. **Create paper structure**: split title, abstract, introduction, related work, method, results, discussion, conclusion, references, appendices, and every paragraph into explicit jobs.
@@ -45,4 +45,5 @@ Before writing, delete unnecessary scope, weak claims, decorative figures, and u
 
 - `references/legal-literature-search.md`
 - `references/paper-structure.md`
+- `references/user-provided-fulltext.md`
 - `references/writing-method-sources.md`

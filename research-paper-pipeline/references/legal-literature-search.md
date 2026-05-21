@@ -30,6 +30,8 @@ If no, use abstracts, metadata, open-access versions, preprints, author pages, o
 
 Do not offer Sci-Hub as an option.
 
+For uploaded full-text files, use `user-provided-fulltext.md`.
+
 ## Search Log Template
 
 ```text
