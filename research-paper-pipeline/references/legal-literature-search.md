@@ -16,6 +16,20 @@ Use lawful sources only:
 
 Do not use Sci-Hub, pirate mirrors, Telegram PDF dumps, shadow libraries, leaked PDFs, or requests for pirated copies.
 
+## Full-Text Access Decision
+
+Ask:
+
+```text
+Do you have lawful access to the full text through a university/library subscription, author manuscript, preprint, open-access copy, or PDF you can upload?
+```
+
+If yes, use that lawful source or user-provided file.
+
+If no, use abstracts, metadata, open-access versions, preprints, author pages, or request that the user obtain access through a library, interlibrary loan, institutional subscription, author request, or publisher page.
+
+Do not offer Sci-Hub as an option.
+
 ## Search Log Template
 
 ```text
