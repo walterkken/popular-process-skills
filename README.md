@@ -1,17 +1,23 @@
 # Popular Process Skills
 
-This repository contains Codex skills that turn widely used work processes into reusable agent workflows.
+Agent skills for turning proven work processes into executable AI-agent workflows.
 
-Initial skills:
+This is a practical library for people who want agents to do structured work instead of producing loose advice. It includes workflows for productivity, goal execution, process improvement, product validation, design, tactical decisions, and research-paper writing.
 
-- `gtd-workflow`
-- `okr-execution`
-- `pdsa-improvement-loop`
-- `dmaic-process-improvement`
-- `design-thinking-sprint`
-- `lean-startup-validation`
-- `ooda-decision-loop`
-- `research-paper-pipeline`
+## Included Skills
+
+| Skill | Use it for |
+| --- | --- |
+| `gtd-workflow` | turn messy tasks, notes, and obligations into trusted next actions |
+| `okr-execution` | convert goals into objectives, measurable key results, initiatives, and check-ins |
+| `pdsa-improvement-loop` | run small continuous-improvement experiments |
+| `dmaic-process-improvement` | improve existing processes with measurable defects or variation |
+| `design-thinking-sprint` | solve user-centered problems through research, prototypes, and tests |
+| `lean-startup-validation` | test startup/product assumptions before scaling |
+| `ooda-decision-loop` | make fast decisions under uncertainty and update from feedback |
+| `research-paper-pipeline` | write a source-grounded paper from legal literature search to final manuscript |
+
+## Why This Is Different
 
 Every skill is supervised by the internal `马斯克` engineering operator pattern:
 
@@ -20,6 +26,36 @@ Every skill is supervised by the internal `马斯克` engineering operator patte
 3. simplify before optimizing
 4. accelerate feedback loops
 5. automate last
+
+That means the agent should not blindly run a framework. It should first ask whether the work should exist at all.
+
+## Quick Example
+
+User:
+
+```text
+My task list is a mess. Turn it into something I can actually execute.
+```
+
+Agent using `$gtd-workflow`:
+
+```text
+Deleted:
+- "Research everything about marketing" because it is too vague.
+
+Project:
+- Launch first public post about agent skills.
+
+Next actions:
+- Draft one 600-word post.
+- Pick 3 GitHub repo links to include.
+- Publish to one channel today.
+
+Waiting for:
+- GitHub profile README update.
+```
+
+More examples are in [`examples/`](examples/).
 
 ## Install locally
 
@@ -36,6 +72,13 @@ ln -s "$PWD/research-paper-pipeline" ~/.codex/skills/research-paper-pipeline
 ```
 
 Restart Codex after installation.
+
+## Related Repositories
+
+- Engineering operator / `马斯克`: https://github.com/walterkken/engineering-operator-agents
+- MATLAB and Simulink automation: https://github.com/walterkken/matlab-simulink-agent-skill
+- Nobel process skills: https://github.com/walterkken/nobel-process-skills
+- Engineering software skills: https://github.com/walterkken/doc-driven-engineering-software-skills
 
 ## Rights
 
