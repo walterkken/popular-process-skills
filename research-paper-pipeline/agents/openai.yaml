@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Pipeline"
+  short_description: "Legal literature search to final manuscript"
+  default_prompt: "Use $research-paper-pipeline to write a source-grounded research paper from legal literature search, section structure, figures, tables, equations, and revision checks."

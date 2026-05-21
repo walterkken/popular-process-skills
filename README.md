@@ -11,6 +11,7 @@ Initial skills:
 - `design-thinking-sprint`
 - `lean-startup-validation`
 - `ooda-decision-loop`
+- `research-paper-pipeline`
 
 Every skill is supervised by the internal `马斯克` engineering operator pattern:
 
@@ -31,6 +32,7 @@ ln -s "$PWD/dmaic-process-improvement" ~/.codex/skills/dmaic-process-improvement
 ln -s "$PWD/design-thinking-sprint" ~/.codex/skills/design-thinking-sprint
 ln -s "$PWD/lean-startup-validation" ~/.codex/skills/lean-startup-validation
 ln -s "$PWD/ooda-decision-loop" ~/.codex/skills/ooda-decision-loop
+ln -s "$PWD/research-paper-pipeline" ~/.codex/skills/research-paper-pipeline
 ```
 
 Restart Codex after installation.
