@@ -16,6 +16,7 @@ This is a practical library for people who want agents to do structured work ins
 | `lean-startup-validation` | test startup/product assumptions before scaling |
 | `ooda-decision-loop` | make fast decisions under uncertainty and update from feedback |
 | `research-paper-pipeline` | write a source-grounded paper from legal literature search to final manuscript |
+| `paper-to-ppt-pipeline` | turn a research paper into a structured, styled PPT deck |
 
 ## Why This Is Different
 
@@ -69,6 +70,7 @@ ln -s "$PWD/design-thinking-sprint" ~/.codex/skills/design-thinking-sprint
 ln -s "$PWD/lean-startup-validation" ~/.codex/skills/lean-startup-validation
 ln -s "$PWD/ooda-decision-loop" ~/.codex/skills/ooda-decision-loop
 ln -s "$PWD/research-paper-pipeline" ~/.codex/skills/research-paper-pipeline
+ln -s "$PWD/paper-to-ppt-pipeline" ~/.codex/skills/paper-to-ppt-pipeline
 ```
 
 Restart Codex after installation.

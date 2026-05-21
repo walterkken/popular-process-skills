@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper to PPT Pipeline"
+  short_description: "Turn papers into structured slide decks"
+  default_prompt: "Use $paper-to-ppt-pipeline to turn a research paper into a structured, styled PPT deck with slide images, figures, tables, and citations."
