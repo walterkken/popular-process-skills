@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Skill Adoption Audit"
+  short_description: "Audit skill repositories for adoption signals"
+  default_prompt: "Use $github-skill-adoption-audit to check stars, traffic, clones, and external indexing for my skill repos."

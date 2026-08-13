@@ -2,7 +2,7 @@
 
 Agent skills for turning proven work processes into executable AI-agent workflows.
 
-This is a practical library for people who want agents to do structured work instead of producing loose advice. It includes workflows for productivity, goal execution, process improvement, product validation, design, tactical decisions, and research-paper writing.
+This is a practical library for people who want agents to do structured work instead of producing loose advice. It includes workflows for productivity, goal execution, process improvement, product validation, design, tactical decisions, research-paper writing, conversation organization, and skill-library maintenance.
 
 ## Included Skills
 
@@ -17,6 +17,9 @@ This is a practical library for people who want agents to do structured work ins
 | `ooda-decision-loop` | make fast decisions under uncertainty and update from feedback |
 | `research-paper-pipeline` | write a source-grounded paper from legal literature search to final manuscript |
 | `paper-to-ppt-pipeline` | turn a research paper into a structured, styled PPT deck |
+| `conversation-declutter` | turn long or messy conversations into reusable summaries, maps, and resume context |
+| `conversation-to-skill-miner` | scan conversation archives and topic memory for safe reusable skill candidates |
+| `github-skill-adoption-audit` | audit stars, forks, clones, views, and discovery signals for public skill repos |
 
 ## Why This Is Different
 
@@ -29,6 +32,10 @@ Every skill is supervised by the internal `马斯克` engineering operator patte
 5. automate last
 
 That means the agent should not blindly run a framework. It should first ask whether the work should exist at all.
+
+## Privacy Boundary
+
+Skills that mine private conversations should generate local candidate reports first. Do not publish raw chats, private profiles, credentials, or sensitive examples. Public uploads should contain only generalized workflow instructions, sanitized references, and reusable scripts.
 
 ## Quick Example
 
@@ -71,6 +78,9 @@ ln -s "$PWD/lean-startup-validation" ~/.codex/skills/lean-startup-validation
 ln -s "$PWD/ooda-decision-loop" ~/.codex/skills/ooda-decision-loop
 ln -s "$PWD/research-paper-pipeline" ~/.codex/skills/research-paper-pipeline
 ln -s "$PWD/paper-to-ppt-pipeline" ~/.codex/skills/paper-to-ppt-pipeline
+ln -s "$PWD/conversation-declutter" ~/.codex/skills/conversation-declutter
+ln -s "$PWD/conversation-to-skill-miner" ~/.codex/skills/conversation-to-skill-miner
+ln -s "$PWD/github-skill-adoption-audit" ~/.codex/skills/github-skill-adoption-audit
 ```
 
 Restart Codex after installation.

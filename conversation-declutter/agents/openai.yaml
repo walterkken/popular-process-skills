@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversation Declutter"
+  short_description: "No-mess method for organizing long conversations"
+  default_prompt: "Use $conversation-declutter to turn this messy conversation into a concise summary, decisions, actions, and next resume prompt."

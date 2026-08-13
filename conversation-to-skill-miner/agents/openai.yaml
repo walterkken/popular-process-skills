@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversation to Skill Miner"
+  short_description: "Mine chats for safe reusable skill candidates"
+  default_prompt: "Use $conversation-to-skill-miner to scan conversation memory and propose publishable skill candidates."
