@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Reliability Troubleshooter"
+  short_description: "Diagnose Codex context, approval, and setup friction"
+  default_prompt: "Use $codex-reliability-troubleshooter to preflight this Codex task and reduce context, approval, and setup failures."

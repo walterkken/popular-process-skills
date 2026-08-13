@@ -20,6 +20,7 @@ This is a practical library for people who want agents to do structured work ins
 | `conversation-declutter` | turn long or messy conversations into reusable summaries, maps, and resume context |
 | `conversation-to-skill-miner` | scan conversation archives and topic memory for safe reusable skill candidates |
 | `github-skill-adoption-audit` | audit stars, forks, clones, views, and discovery signals for public skill repos |
+| `codex-reliability-troubleshooter` | diagnose Codex context, instruction, approval, performance, and scope friction |
 
 ## Why This Is Different
 
@@ -81,6 +82,7 @@ ln -s "$PWD/paper-to-ppt-pipeline" ~/.codex/skills/paper-to-ppt-pipeline
 ln -s "$PWD/conversation-declutter" ~/.codex/skills/conversation-declutter
 ln -s "$PWD/conversation-to-skill-miner" ~/.codex/skills/conversation-to-skill-miner
 ln -s "$PWD/github-skill-adoption-audit" ~/.codex/skills/github-skill-adoption-audit
+ln -s "$PWD/codex-reliability-troubleshooter" ~/.codex/skills/codex-reliability-troubleshooter
 ```
 
 Restart Codex after installation.
